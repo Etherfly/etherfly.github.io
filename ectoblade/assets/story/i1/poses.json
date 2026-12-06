@@ -1,0 +1,185 @@
+{
+  "rebel": {
+    "idle": {
+      "S": {
+        "frames": [
+          "rebel-idle-01-S.png"
+        ],
+        "duration": 1000,
+        "loop": false
+      },
+      "SE": {
+        "frames": [
+          "rebel-idle-01-SE.png"
+        ],
+        "duration": 1000,
+        "loop": false
+      },
+      "E": {
+        "frames": [
+          "rebel-idle-01-E.png"
+        ],
+        "duration": 1000,
+        "loop": false
+      },
+      "NE": {
+        "frames": [
+          "rebel-idle-01-NE.png"
+        ],
+        "duration": 1000,
+        "loop": false
+      },
+      "N": {
+        "frames": [
+          "rebel-idle-01-N.png"
+        ],
+        "duration": 1000,
+        "loop": false
+      },
+      "NW": {
+        "frames": [
+          "rebel-idle-01-NW.png"
+        ],
+        "duration": 1000,
+        "loop": false
+      },
+      "W": {
+        "frames": [
+          "rebel-idle-01-W.png"
+        ],
+        "duration": 1000,
+        "loop": false
+      },
+      "SW": {
+        "frames": [
+          "rebel-idle-01-SW.png"
+        ],
+        "duration": 1000,
+        "loop": false
+      }
+    },
+    "ready": {
+      "S": {
+        "frames": [
+          "rebel-ready-01-S.png"
+        ],
+        "duration": 600,
+        "loop": false
+      },
+      "SE": {
+        "frames": [
+          "rebel-ready-01-SE.png"
+        ],
+        "duration": 600,
+        "loop": false
+      },
+      "E": {
+        "frames": [
+          "rebel-ready-01-E.png"
+        ],
+        "duration": 600,
+        "loop": false
+      },
+      "NE": {
+        "frames": [
+          "rebel-ready-01-NE.png"
+        ],
+        "duration": 600,
+        "loop": false
+      },
+      "N": {
+        "frames": [
+          "rebel-ready-01-N.png"
+        ],
+        "duration": 600,
+        "loop": false
+      },
+      "NW": {
+        "frames": [
+          "rebel-ready-01-NW.png"
+        ],
+        "duration": 600,
+        "loop": false
+      },
+      "W": {
+        "frames": [
+          "rebel-ready-01-W.png"
+        ],
+        "duration": 600,
+        "loop": false
+      },
+      "SW": {
+        "frames": [
+          "rebel-ready-01-SW.png"
+        ],
+        "duration": 600,
+        "loop": false
+      }
+    },
+    "circle": {
+      "S": {
+        "frames": [
+          "rebel-circle-01-S.png",
+          "rebel-circle-02-S.png"
+        ],
+        "duration": 150,
+        "loop": false
+      }
+    },
+    "fall": {
+      "S": {
+        "frames": [
+          "rebel-fall-01-S.png",
+          "rebel-fall-02-S.png"
+        ],
+        "duration": 400,
+        "loop": false
+      }
+    },
+    "dead": {
+      "S": {
+        "frames": [
+          "rebel-dead-01-S.png"
+        ],
+        "duration": 1000,
+        "loop": false
+      }
+    }
+  },
+  "garden-infantry": {
+    "fall": {
+      "E": {
+        "frames": [
+          "garden-infantry-fall-01-E.png",
+          "garden-infantry-fall-02-E.png"
+        ],
+        "duration": 180,
+        "loop": false
+      },
+      "W": {
+        "frames": [
+          "garden-infantry-fall-01-W.png",
+          "garden-infantry-fall-02-W.png"
+        ],
+        "duration": 180,
+        "loop": false
+      }
+    },
+    "dead": {
+      "E": {
+        "frames": [
+          "garden-infantry-dead-01-E.png"
+        ],
+        "duration": 1000,
+        "loop": false
+      },
+      "W": {
+        "frames": [
+          "garden-infantry-dead-01-W.png"
+        ],
+        "duration": 1000,
+        "loop": false
+      }
+    }
+  }
+}
